@@ -7,6 +7,9 @@ It is a **demonstration, not an evaluation**: it shows how the autonomy of a sma
 multi-agent system can be set per function type and where the human steps in. The
 design goals are transparency, reproducibility and an easy start, not maximum performance.
 
+This repository contains the final version of the prototype used in the seminar paper.
+The development history was consolidated into a single commit before publication.
+
 ## Use case
 
 **Disposition of returned IT devices (IT asset disposition).** An IT refurbisher receives
