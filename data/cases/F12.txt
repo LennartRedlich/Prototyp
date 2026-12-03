@@ -1,0 +1,12 @@
+INCOMING INSPECTION REPORT
+Serial: SP-N800-1240        Date: 2026-10-14        Technician: MK
+Source: corporate fleet
+
+Powers on. Touch + display ok.
+Rear camera: app crashes on start, could be SW or the module?? not followed up -
+shift end.
+Front cam ok.
+Charging: wireless ok, cable not tried.
+Speaker/mic: tbd
+Cosmetics: tbd, protective film still on.
+Wipe certified (done by night shift).

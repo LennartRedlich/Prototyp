@@ -1,0 +1,8 @@
+serial,device_type,model,purchase_year,original_price_eur,resale_value_eur,harvestable_parts_value_eur,source
+T-STD,laptop,Test laptop,2022,1000,400,100,leasing
+T-SWOLLEN,smartphone,Test phone with swollen battery,2022,600,300,80,corporate
+T-NOWIPE,laptop,Test laptop with failed wipe,2022,1000,400,100,leasing
+T-NOTDONE,laptop,Test laptop without wipe,2022,1000,400,100,leasing
+T-HIGH,laptop,Test premium laptop,2023,2400,800,300,leasing
+T-LIMIT,laptop,Test laptop at the G3 limit,2023,1500,500,200,leasing
+T-DEAD,laptop,Test laptop that does not boot,2020,1000,400,100,corporate

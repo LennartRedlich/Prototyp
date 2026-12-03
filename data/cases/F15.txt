@@ -1,0 +1,9 @@
+INCOMING INSPECTION REPORT
+Serial: TB-T120-0031        Date: 2026-10-15        Technician: JS
+Source: leasing return
+
+Very good unit. All tests green. Battery 93%.
+Display flawless, housing nearly no wear -> Grade A.
+BUT: device still has an activation lock / MDM profile from the previous owner
+(corporate account). Wipe run aborted by the station -> status failed. Customer
+contacted for release, no answer yet.

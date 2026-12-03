@@ -1,0 +1,10 @@
+# Pinned for reproducibility (Python 3.11+)
+langgraph==1.2.22
+langchain-core==1.8.1
+langchain-ollama==1.1.0
+langchain-anthropic==1.7.10   # optional provider, only imported if LLM_PROVIDER=anthropic
+pydantic==2.14.3
+PyYAML==6.0.3
+streamlit==1.67.0           # GUI (app.py); pulls in pandas
+pypdf==7.2.0                # PDF upload in the GUI (text layer only)
+pytest==9.2.0

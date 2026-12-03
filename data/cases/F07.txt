@@ -1,0 +1,12 @@
+INCOMING INSPECTION REPORT
+Serial: LT-5414-0786        Date: 2026-10-09        Technician: MK
+Source: corporate fleet
+
+Boots, works. Station: kbd test failed, rest green.
+Keyboard: several keys worn shiny, "N" and left Shift only react when pressed
+hard -> kbd needs replacing.
+Battery 58%, runtime under 2 h.
+Display ok. Ports ok. Fan ok but dusty. RAM/SSD ok.
+Cosmetics: clearly used - scratches on lid, palm rest shiny, small dent at front
+left corner. Housing not cracked, hinges ok. B-grade at best.
+Wipe certified.

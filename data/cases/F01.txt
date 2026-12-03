@@ -1,0 +1,13 @@
+INCOMING INSPECTION REPORT
+Serial: LT-5420-0457        Date: 2026-10-06        Technician: MK
+Source: leasing return
+
+Boots normally, login screen reached, BIOS not locked.
+Keyboard: keys E, R, T and space bar dead / intermittent. Looks like an old spill -
+sticky residue under the keycaps. Checked under the kbd: board side dry, no
+corrosion. Ext. USB kbd works fine.
+Display ok, no pixel errors, no pressure marks. Touchpad ok. Ports ok (USB-C
+charging tested). Fan quiet. RAM + SSD pass the station test.
+Battery holds charge, station says 88%.
+Cosmetics: light scratches on lid, palm rest fine -> Grade A after cleaning.
+Wipe done + certified.

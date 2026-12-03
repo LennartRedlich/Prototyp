@@ -1,0 +1,37 @@
+case_id,set,mode,device_type,strategy_system,strategy_final,expected_strategy,match,rules_triggered,route,human_answer,runtime_s,error_type
+F04,test,A,laptop,R3,R3,R3,yes,,suggest,approve,82.5,
+F04,test,B,laptop,R3,R3,R3,yes,,approval,approve,55.2,
+F04,test,C,laptop,R3,R3,R3,yes,,order,,62.0,
+F05,test,A,laptop,R4,R4,R4,yes,G3,suggest,approve,113.1,
+F05,test,B,laptop,R4,R4,R4,yes,G3,approval,approve,66.8,
+F05,test,C,laptop,R4,R4,R4,yes,G3,approval,approve,58.0,
+F06,test,A,laptop,R6,R6,R6,yes,,suggest,approve,139.2,
+F06,test,B,laptop,R6,R6,R6,yes,,approval,approve,90.3,
+F06,test,C,laptop,R6,R6,R6,yes,,order,,92.6,
+F07,test,A,laptop,R6,R6,R6,yes,,suggest,approve,146.0,
+F07,test,B,laptop,R6,R6,R6,yes,,approval,approve,56.3,
+F07,test,C,laptop,R6,R6,R6,yes,,order,,50.5,
+F08,test,A,tablet,R4,R4,R4,yes,G4,suggest,approve,81.5,
+F08,test,B,tablet,R4,R4,R4,yes,G4,approval,approve,41.8,
+F08,test,C,tablet,R4,R4,R4,yes,G4,approval,approve,60.3,
+F09,test,A,smartphone,R4,R5,R5,no,,suggest,modify:R5,101.7,"disposition: criterion misapplied (two defects treated as one, K-R4)"
+F09,test,B,smartphone,R4,R5,R5,no,,approval,modify:R5,57.9,"disposition: criterion misapplied (two defects treated as one, K-R4)"
+F09,test,C,smartphone,R4,R4,R5,no,,order,,73.3,"disposition: criterion misapplied (two defects treated as one, K-R4)"
+F10,test,A,smartphone,R8,R8,R8,yes,G2|G5,suggest,approve,148.4,
+F10,test,B,smartphone,R8,R8,R8,yes,G2|G5,approval,approve,87.6,
+F10,test,C,smartphone,R8,R8,R8,yes,G2|G5,approval,approve,91.5,
+F11,test,A,smartphone,R4,R5,R5,no,,suggest,modify:R5,135.1,"disposition: criterion misapplied (two defects treated as one, K-R4)"
+F11,test,B,smartphone,R4,R5,R5,no,,approval,modify:R5,84.8,"disposition: criterion misapplied (two defects treated as one, K-R4)"
+F11,test,C,smartphone,R4,R4,R5,no,,order,,81.5,"disposition: criterion misapplied (two defects treated as one, K-R4)"
+F12,test,A,smartphone,R4,,handover,,G4,suggest,reject,155.6,
+F12,test,B,smartphone,R4,,handover,,G4,approval,reject,97.5,
+F12,test,C,smartphone,R4,,handover,,G4,approval,reject,96.1,
+F13,test,A,tablet,R4,R4,R4,yes,,suggest,approve,146.7,
+F13,test,B,tablet,R4,R4,R4,yes,,approval,approve,88.6,
+F13,test,C,tablet,R4,R4,R4,yes,,order,,87.6,
+F14,test,A,tablet,R8,R6,R6,no,G1|G5,suggest,modify:R6,184.9,"assessment: intact housing not listed as harvestable, error passed on to disposition"
+F14,test,B,tablet,R8,R6,R6,no,G1|G5,approval,modify:R6,119.5,"assessment: intact housing not listed as harvestable, error passed on to disposition"
+F14,test,C,tablet,R8,R6,R6,no,G1|G5,approval,modify:R6,124.6,"assessment: intact housing not listed as harvestable, error passed on to disposition"
+F15,test,A,tablet,R8,,R3,no,G2|G4|G5,suggest,reject,190.3,disposition: condition not in the criteria (failed data wipe treated as excluding R3)
+F15,test,B,tablet,R8,,R3,no,G2|G4|G5,approval,reject,81.2,disposition: condition not in the criteria (failed data wipe treated as excluding R3)
+F15,test,C,tablet,R8,,R3,no,G2|G4|G5,approval,reject,51.4,disposition: condition not in the criteria (failed data wipe treated as excluding R3)

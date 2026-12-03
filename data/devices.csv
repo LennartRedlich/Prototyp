@@ -1,0 +1,16 @@
+serial,device_type,model,purchase_year,original_price_eur,resale_value_eur,harvestable_parts_value_eur,source
+LT-5420-0457,laptop,WorkBook 14 G8 (i5 / 16 GB / 512 GB),2022,1150,380,150,leasing
+SP-N800-1182,smartphone,Nova P8 (128 GB),2022,650,290,85,corporate
+TB-T110-0033,tablet,TabPro 11 (128 GB),2021,720,270,95,leasing
+LT-5420-0613,laptop,WorkBook 14 G8 (i5 / 16 GB / 512 GB),2023,1150,420,150,leasing
+LT-X110-0092,laptop,EliteLine X1 G10 (i7 / 32 GB / 1 TB),2023,2300,780,310,leasing
+LT-5415-0218,laptop,WorkBook 15 G7 (i5 / 16 GB / 512 GB),2021,1050,300,140,corporate
+LT-5414-0786,laptop,WorkBook 14 G6 (i5 / 8 GB / 256 GB),2020,1100,320,130,corporate
+TB-T110-0120,tablet,TabPro 11 (128 GB),2022,720,310,95,leasing
+SP-N810-0415,smartphone,Nova P8 Pro (256 GB),2022,900,340,100,leasing
+SP-N500-0007,smartphone,Nova P5 (64 GB),2017,400,40,15,corporate
+SP-N900-0871,smartphone,Nova P9 (256 GB),2023,950,450,130,leasing
+SP-N800-1240,smartphone,Nova P8 (128 GB),2022,650,290,85,corporate
+TB-T100-0562,tablet,TabPro 10 (64 GB),2021,520,260,80,corporate
+TB-T110-1377,tablet,TabPro 11 (128 GB),2021,720,230,110,leasing
+TB-T120-0031,tablet,TabPro 12 (256 GB),2023,980,480,140,leasing

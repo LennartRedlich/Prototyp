@@ -1,0 +1,8 @@
+serial,functional_test,battery_health_pct,battery_swollen,data_wipe_status
+T-STD,partial,90,false,certified
+T-SWOLLEN,pass,70,true,certified
+T-NOWIPE,pass,90,false,failed
+T-NOTDONE,pass,90,false,not_done
+T-HIGH,pass,90,false,certified
+T-LIMIT,pass,90,false,certified
+T-DEAD,fail,,false,certified

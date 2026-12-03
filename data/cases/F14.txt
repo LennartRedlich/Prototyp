@@ -1,0 +1,12 @@
+INCOMING INSPECTION REPORT
+Serial: TB-T110-1377        Date: 2026-10-15        Technician: TB
+Source: leasing return
+
+!! Battery swollen - display lifted on the long side, gap visible. Isolated in
+safety box after a short test.
+Short test: boots, touch reacts, but display shows bright pressure spots + a
+yellow area in the middle (from the battery pushing) -> panel damaged.
+Charging port ok (was charging on arrival). Back housing ok, not bent, light
+scratches.
+Cameras/speakers: ok in short test.
+Wipe certified (done remotely via MDM before shipping, cert attached).

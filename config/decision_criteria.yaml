@@ -1,0 +1,81 @@
+# Decision criteria for the Disposition Agent.
+# STATUS: DRAFT - values and wording are the author's domain decisions.
+#
+# This file is the single source of the decision logic: it is rendered into the
+# system prompt of the Disposition Agent (prototype/agents.py -> render_criteria)
+# and its IDs are used by guardrail G5 to validate the agent's output.
+# Change criteria or thresholds here, nowhere else.
+
+# All cost limits refer to the resale value of the device (Grade A, devices.csv).
+reference_value: resale value of the device (Grade A, from the master data)
+
+parameters:
+  # Used in K-R3 below and by the Assessment Agent: below this value the battery
+  # counts as a defective component. {battery_health_min_pct} is filled in from here.
+  battery_health_min_pct: 80
+
+evaluation_order: [K-R3, K-R4, K-R5, K-R6, K-R8]
+
+order_note: >
+  Check from the most circular strategy downwards: K-R3, K-R4, K-R5, K-R6. The first
+  fulfilled criterion wins. K-R8 applies only if none of the others is fulfilled.
+
+criteria:
+  - id: K-R3
+    strategy: R3
+    name: Reuse
+    conditions:
+      - Functional test passed
+      - No defects
+      - Battery health at least {battery_health_min_pct} %
+      - Only light signs of use
+    max_cost_pct_of_resale_value: null
+    cost_note: Costs are data wipe and cleaning only. Resale as a used device (Grade A).
+
+  - id: K-R4
+    strategy: R4
+    name: Repair
+    conditions:
+      - >-
+        Exactly one defective replaceable component (battery, display, keyboard,
+        charging port, fan)
+      - Mainboard functional
+    max_cost_pct_of_resale_value: 40
+    cost_note: Repair cost must be below the limit.
+
+  - id: K-R5
+    strategy: R5
+    name: Refurbish
+    conditions:
+      - >-
+        Several shortcomings (e.g. clearly visible signs of use plus a weak battery,
+        or several minor defects)
+      - Mainboard functional
+    max_cost_pct_of_resale_value: 50
+    cost_note: Refurbishing cost must be below the limit. Sold as refurbished B-grade.
+
+  - id: K-R6
+    strategy: R6
+    name: Remanufacture
+    conditions:
+      - >-
+        Device not economically repairable (cost above the limits of K-R4 / K-R5,
+        or mainboard defective)
+      - Value of the harvestable components is greater than the disassembly cost
+    max_cost_pct_of_resale_value: null
+    cost_note: >-
+      Intact components are removed and used as spare parts in devices with the same
+      function.
+
+  - id: K-R8
+    strategy: R8
+    name: Recycle
+    conditions:
+      - >-
+        None of the other strategies is fulfilled (e.g. extensive liquid damage, very
+        old model without demand for spare parts, value of the harvestable components
+        not above the disassembly cost)
+    max_cost_pct_of_resale_value: null
+    cost_note: >-
+      Material recovery (e-waste) after storage media were wiped with a certificate or
+      physically destroyed.

@@ -1,0 +1,13 @@
+INCOMING INSPECTION REPORT
+Serial: SP-N500-0007        Date: 2026-10-13        Technician: TB
+Source: corporate fleet
+
+Dead. No reaction to charger or power button.
+Liquid indicators (SIM tray + inside) red. Opened: corrosion all over the board,
+green/white residue on connectors, shield cans rusty. Battery connector burnt.
+Display delaminated at the edges, moisture under the glass. Camera lens fogged
+from inside. Charging port corroded.
+Battery not swollen but contacts corroded.
+Old model (2017), we have no demand for parts of this series any more.
+Wipe: not possible, device does not boot -> station logged "failed". Storage is
+soldered.

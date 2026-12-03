@@ -1,0 +1,13 @@
+INCOMING INSPECTION REPORT
+Serial: LT-5415-0218        Date: 2026-10-09        Technician: JS
+Source: corporate fleet
+
+No power. No LED, no fan spin, nothing with known-good 65 W charger or with
+known-good battery. Tried RTC reset / hard reset - no change. Charging port
+measured ok (19.5 V arrives at the board). -> Mainboard dead (short on main rail,
+board gets warm near the charging IC).
+No liquid traces.
+Display tested on donor unit: ok, no defects. Keyboard ok on donor. RAM (2x8) +
+SSD tested in donor: ok. SSD wiped externally in the dock, certified.
+Battery: could not be read by the station (no boot); visually ok, not swollen.
+Housing: good, normal wear, hinges tight.

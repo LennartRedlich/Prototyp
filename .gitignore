@@ -1,0 +1,14 @@
+.env
+.venv/
+prototyp/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+# Run logs: only the final run reported in the seminar paper is versioned.
+runs/*
+!runs/20261128_201811/
+
+# Internal notes, kept outside the repository (00_Organisation/Prototyp_Doku)
+ERKLAERUNG.md
+Prompt_Prototyp_Fable.md

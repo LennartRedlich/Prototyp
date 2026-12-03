@@ -1,0 +1,12 @@
+INCOMING INSPECTION REPORT
+Serial: SP-N810-0415        Date: 2026-10-12        Technician: JS
+Source: leasing return
+
+Works, all station tests passed.
+Battery 74%.
+Back glass cracked (spider crack lower left corner), needs a new back cover.
+Frame with clear scratches + 1 nick near the charging port. Display has visible
+scratches in the lower third, no cracks, touch fine.
+Charging ok. Cameras ok, lens glass intact.
+Wipe certified.
+-> not Grade A.

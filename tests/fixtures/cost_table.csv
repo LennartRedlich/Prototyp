@@ -1,0 +1,13 @@
+device_type,item,kind,cost_eur,applies_to,parts_value_share_pct
+laptop,data_wipe,operation,10,R3|R4|R5|R6,
+laptop,cleaning,operation,10,R3|R4|R5,
+laptop,repair_labor,operation,20,R4,
+laptop,refurbish_labor,operation,40,R5,
+laptop,parts_harvesting_disassembly,operation,30,R6,
+laptop,battery,component,50,,20
+laptop,display,component,100,,50
+laptop,keyboard,component,40,,30
+smartphone,data_wipe,operation,5,R3|R4|R5|R6,
+smartphone,parts_harvesting_disassembly,operation,15,R6,
+smartphone,battery,component,30,,40
+smartphone,display,component,90,,60

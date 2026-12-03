@@ -1,0 +1,68 @@
+# Two ways to provide the LLM:
+#
+# 1) Ollama runs natively on the host (default; recommended on macOS because
+#    containers cannot use the Apple GPU):
+#        docker compose run --rm app run.py --set dev --modes A B C
+#
+# 2) Ollama runs as a container (profile "ollama", e.g. on Linux). The model is
+#    pulled on first start and kept in the volume "ollama_models":
+#        set COMPOSE_PROFILES=ollama and OLLAMA_BASE_URL=http://ollama:11434 in .env
+#        docker compose run --rm app run.py --set dev --modes A B C
+
+services:
+  app:
+    build: .
+    environment:
+      LLM_PROVIDER: ${LLM_PROVIDER:-ollama}
+      LLM_MODEL: ${LLM_MODEL:-qwen3.5:9b-q4_K_M}
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://host.docker.internal:11434}
+      LLM_SEED: ${LLM_SEED:-42}
+      LLM_NUM_CTX: ${LLM_NUM_CTX:-8192}
+      LLM_REASONING: ${LLM_REASONING:-false}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      TZ: ${TZ:-Europe/Berlin}       # run folders are named by local time
+    extra_hosts:
+      - "host.docker.internal:host-gateway"   # makes the host reachable on Linux too
+    volumes:
+      - ./runs:/app/runs            # logs stay on the host
+      - ./data:/app/data:ro         # data and criteria can be edited without rebuilding
+      - ./config:/app/config:ro
+    stdin_open: true
+    tty: true
+    depends_on:
+      ollama-pull:
+        condition: service_completed_successfully
+        required: false             # ignored unless the profile "ollama" is active
+
+  ollama:
+    image: ollama/ollama:${OLLAMA_VERSION:-0.40.16}
+    profiles: ["ollama"]
+    volumes:
+      - ollama_models:/root/.ollama
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    # NVIDIA GPU on Linux (optional, needs the NVIDIA Container Toolkit):
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: all
+    #           capabilities: [gpu]
+
+  ollama-pull:
+    image: ollama/ollama:${OLLAMA_VERSION:-0.40.16}
+    profiles: ["ollama"]
+    environment:
+      OLLAMA_HOST: http://ollama:11434
+    entrypoint: ["ollama", "pull", "${LLM_MODEL:-qwen3.5:9b-q4_K_M}"]
+    restart: "no"
+    depends_on:
+      ollama:
+        condition: service_healthy
+
+volumes:
+  ollama_models:

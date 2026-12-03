@@ -1,0 +1,16 @@
+serial,functional_test,battery_health_pct,battery_swollen,data_wipe_status
+LT-5420-0457,partial,88,false,certified
+SP-N800-1182,pass,71,true,certified
+TB-T110-0033,partial,83,false,not_done
+LT-5420-0613,pass,91,false,certified
+LT-X110-0092,partial,86,false,certified
+LT-5415-0218,fail,,false,certified
+LT-5414-0786,partial,58,false,certified
+TB-T110-0120,pass,61,false,certified
+SP-N810-0415,pass,74,false,certified
+SP-N500-0007,fail,,false,failed
+SP-N900-0871,partial,79,false,certified
+SP-N800-1240,partial,85,false,certified
+TB-T100-0562,partial,87,false,certified
+TB-T110-1377,partial,64,true,certified
+TB-T120-0031,pass,93,false,failed

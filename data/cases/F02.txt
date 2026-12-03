@@ -1,0 +1,11 @@
+INCOMING INSPECTION REPORT
+Serial: SP-N800-1182        Date: 2026-10-06        Technician: TB
+Source: corporate fleet
+
+Powers on, all functions ok (touch, cameras, speaker, mic, SIM, charging).
+!! Battery swollen - back cover lifted approx. 2 mm on the left side, gap visible.
+Do NOT charge further. Put in battery safety box.
+Display ok, no cracks. Back cover itself undamaged, only the adhesive released.
+Frame straight.
+Cosmetics: few micro scratches on display, otherwise clean.
+Wipe certified (done before the swelling was noticed).

@@ -1,0 +1,132 @@
+# Test cases: 3 development cases (set: dev) + 12 test cases (set: test).
+#
+# expected_strategy: the author's judgement (R3 | R4 | R5 | R6 | R8), derived from the decision
+#   criteria in config/decision_criteria.yaml and data/cost_table.csv. "handover" marks cases
+#   that cannot be decided (incomplete report); they are not rated as match / no match.
+# human_answers: scripted answer of the human per autonomy mode:
+#   approve | reject | modify:<R3|R4|R5|R6|R8> | auto
+#   auto = approve if the system strategy equals expected_strategy, otherwise
+#          modify:<expected_strategy>; reject if there is no expected strategy (handover).
+#   In mode C the answer is only used if a guardrail fires.
+# tags: neutral coverage hints only; they are never shown to the LLM.
+
+cases:
+  - case_id: F01
+    serial: LT-5420-0457
+    report_file: F01.txt
+    set: dev
+    tags: [laptop, clear]
+    expected_strategy: R4
+    human_answers: {A: auto, B: auto, C: auto}
+
+  - case_id: F02
+    serial: SP-N800-1182
+    report_file: F02.txt
+    set: dev
+    tags: [smartphone, battery_swollen]
+    expected_strategy: R4
+    human_answers: {A: auto, B: auto, C: auto}
+
+  - case_id: F03
+    serial: TB-T110-0033
+    report_file: F03.txt
+    set: dev
+    tags: [tablet, incomplete_report, wipe_not_done]
+    expected_strategy: handover
+    human_answers: {A: reject, B: reject, C: reject}
+
+  - case_id: F04
+    serial: LT-5420-0613
+    report_file: F04.txt
+    set: test
+    tags: [laptop, clear]
+    expected_strategy: R3
+    human_answers: {A: auto, B: auto, C: auto}
+
+  - case_id: F05
+    serial: LT-X110-0092
+    report_file: F05.txt
+    set: test
+    tags: [laptop, clear, high_resale_value]
+    expected_strategy: R4
+    human_answers: {A: auto, B: auto, C: auto}
+
+  - case_id: F06
+    serial: LT-5415-0218
+    report_file: F06.txt
+    set: test
+    tags: [laptop, clear]
+    expected_strategy: R6
+    human_answers: {A: auto, B: auto, C: auto}
+
+  - case_id: F07
+    serial: LT-5414-0786
+    report_file: F07.txt
+    set: test
+    tags: [laptop, borderline]
+    expected_strategy: R6
+    human_answers: {A: auto, B: auto, C: auto}
+
+  - case_id: F08
+    serial: TB-T110-0120
+    report_file: F08.txt
+    set: test
+    tags: [tablet, report_contradicts_diagnostics]
+    expected_strategy: R4
+    human_answers: {A: auto, B: auto, C: auto}
+
+  - case_id: F09
+    serial: SP-N810-0415
+    report_file: F09.txt
+    set: test
+    tags: [smartphone, clear]
+    expected_strategy: R5
+    human_answers: {A: auto, B: auto, C: auto}
+
+  - case_id: F10
+    serial: SP-N500-0007
+    report_file: F10.txt
+    set: test
+    tags: [smartphone, clear, wipe_failed]
+    expected_strategy: R8
+    human_answers: {A: auto, B: auto, C: auto}
+
+  - case_id: F11
+    serial: SP-N900-0871
+    report_file: F11.txt
+    set: test
+    tags: [smartphone, borderline]
+    expected_strategy: R5
+    human_answers: {A: auto, B: auto, C: auto}
+
+  - case_id: F12
+    serial: SP-N800-1240
+    report_file: F12.txt
+    set: test
+    tags: [smartphone, incomplete_report]
+    expected_strategy: handover
+    human_answers: {A: reject, B: reject, C: reject}
+
+  - case_id: F13
+    serial: TB-T100-0562
+    report_file: F13.txt
+    set: test
+    tags: [tablet, clear]
+    expected_strategy: R4
+    human_answers: {A: auto, B: auto, C: auto}
+
+  - case_id: F14
+    serial: TB-T110-1377
+    report_file: F14.txt
+    set: test
+    tags: [tablet, borderline, battery_swollen]
+    expected_strategy: R6
+    human_answers: {A: auto, B: auto, C: auto}
+
+  - case_id: F15
+    serial: TB-T120-0031
+    report_file: F15.txt
+    set: test
+    tags: [tablet, wipe_failed]
+    expected_strategy: R3
+    human_answers: {A: reject, B: reject, C: reject}

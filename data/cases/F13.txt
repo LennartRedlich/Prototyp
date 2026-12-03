@@ -1,0 +1,10 @@
+INCOMING INSPECTION REPORT
+Serial: TB-T100-0562        Date: 2026-10-14        Technician: JS
+Source: corporate fleet
+
+Boots, works, touch + display ok, cameras ok, speakers ok.
+Charging port loose/worn - cable only charges when pressed sideways, pins bent.
+Charged via pogo dock for the tests. -> port to be replaced.
+Battery 87%.
+Cosmetics: light wear, small scratches on the back. Display without scratches.
+Wipe certified.

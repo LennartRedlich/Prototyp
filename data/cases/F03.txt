@@ -1,0 +1,11 @@
+INCOMING INSPECTION REPORT
+Serial: TB-T110-0033        Date: 2026-10-07        Technician: MK
+Source: leasing return
+
+Device arrived without charger, battery at 4% -> only short power-on possible.
+Boots to setup screen. Touch seemed ok in the 2 min I had, no full touch grid test.
+Cameras / speakers / WiFi: not tested.
+Charging port: not tested (no matching cable at bench 3).
+Data wipe not started - battery too low.
+Cosmetics: ? did not remove the case, it's a glued-on rugged cover.
+To be continued when a charger is available.

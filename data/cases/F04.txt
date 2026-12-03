@@ -1,0 +1,10 @@
+INCOMING INSPECTION REPORT
+Serial: LT-5420-0613        Date: 2026-10-08        Technician: MK
+Source: leasing return
+
+Boots fast, all station tests green (kbd, display, ports, WiFi, cam, audio).
+Battery 91%, 112 cycles.
+Display flawless. Keyboard like new, no shiny keys.
+Cosmetics: minimal - 2 fine scratches on the bottom cover, lid clean. Grade A.
+BIOS pw removed by customer. Wipe certified.
+No defects.

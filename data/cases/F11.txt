@@ -1,0 +1,11 @@
+INCOMING INSPECTION REPORT
+Serial: SP-N900-0871        Date: 2026-10-13        Technician: MK
+Source: leasing return
+
+Powers on, works. Station: display test failed (glass), rest ok.
+Display glass cracked top right corner, crack approx. 3 cm, touch still works
+everywhere, OLED underneath fine. -> display assy to be replaced.
+Battery: station says 79%. Customer note says battery was "fine".
+Housing/frame: light wear, 1-2 hairline scratches on the back.
+Cameras, charging, speakers ok.
+Wipe certified.
