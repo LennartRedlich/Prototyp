@@ -128,6 +128,8 @@ GPU the runs are slow; for an NVIDIA GPU see the commented `deploy` block in
 
 ### Without Docker
 
+Requirements: Python 3.11 or newer and Ollama running locally.
+
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
@@ -235,6 +237,9 @@ tests/                     pytest suite with a fake LLM
   undecidable cases (incomplete report), which are not rated.
 - Predefined human answer `auto`: approve a correct suggestion, otherwise modify it to the
   expected strategy; reject (hand over) if there is no expected strategy.
+
+**Run reported in the paper:** `runs/20261128_201811/` contains the logs of the 12 test cases
+in modes A, B and C reported in Chapter 6 (`summary.csv`, one `.md` and `.json` per case and mode).
 
 ## Limitations
 
