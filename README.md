@@ -1,10 +1,10 @@
-# Return Disposition Prototype – Adjustable Autonomy in a Multi-Agent System
+# Return Disposition Prototype – Adjustable Autonomy with Two LLM Agents
 
 Prototype for the seminar paper *"Agentic AI for Circular Business Processes"*
 (M.Sc. Information Systems, University of Würzburg).
 
-It is a **demonstration, not an evaluation**: it shows how the autonomy of a small
-multi-agent system can be set per function type and where the human steps in. The
+It is a **demonstration, not an evaluation**: it shows how the autonomy of two
+cooperating LLM agents can be set per function type and where the human steps in. The
 design goals are transparency, reproducibility and an easy start, not maximum performance.
 
 This repository contains the final version of the prototype used in the seminar paper.
@@ -73,7 +73,7 @@ There is no supervisor agent because the flow is linear.
 | C – autonomous with exceptions | The order is created directly and the human is informed afterwards. If any guardrail fires, approval is required first (human-on-the-loop). |
 
 Human answers: `approve`, `reject` (no order, handover to a human) or `modify:<strategy>`
-(order with the human's strategy), either typed in (`--interactive`) or scripted per case
+(order with the human's strategy), either typed in (`--interactive`) or predefined per case
 and mode in `data/testcases.yaml` for reproducible runs.
 
 ### Guardrails (code in `prototype/guardrail.py`)
@@ -168,7 +168,7 @@ streamlit run app.py          # opens http://localhost:8501
 - **Batch results**: summary table, `evaluate.py` tables and decision traces of any run folder.
 - **How it works**: process diagram, modes, guardrails and decision criteria.
 
-The batch evaluation for the paper is still done with `run.py` (scripted human answers).
+The batch evaluation for the paper is still done with `run.py` (predefined human answers).
 
 ## Configuration
 
@@ -223,7 +223,7 @@ data/devices.csv           master data (model, resale value, harvestable parts v
 data/diagnostics.csv       test-station diagnostics (functional test, battery, data wipe)
 data/cost_table.csv        costs per operation / component and device type
 data/cases/*.txt           inspection reports (free text)
-data/testcases.yaml        3 development + 12 test cases, scripted human answers
+data/testcases.yaml        3 development + 12 test cases, predefined human answers
 tests/                     pytest suite with a fake LLM
 ```
 
@@ -233,7 +233,7 @@ tests/                     pytest suite with a fake LLM
 - Prompts were adjusted on the development cases only.
 - `expected_strategy` is the author's judgement under the decision criteria; `handover` marks
   undecidable cases (incomplete report), which are not rated.
-- Scripted human answer `auto`: approve a correct suggestion, otherwise modify it to the
+- Predefined human answer `auto`: approve a correct suggestion, otherwise modify it to the
   expected strategy; reject (hand over) if there is no expected strategy.
 
 ## Limitations
